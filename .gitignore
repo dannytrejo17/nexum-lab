@@ -1,0 +1,10 @@
+node_modules/
+nexum.db
+nexum.db-wal
+nexum.db-shm
+exports/
+.env
+INSTRUCTOR.md
+cookies.txt
+ck.txt
+*.db-journal

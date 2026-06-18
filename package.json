@@ -1,0 +1,19 @@
+{
+  "name": "nexum-platform",
+  "version": "3.1.0",
+  "private": true,
+  "description": "Nexum — workspace collaboration platform (staging)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "reset-db": "node server.js --reset-db"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.9.1",
+    "cookie-parser": "^1.4.7",
+    "express": "^4.21.2"
+  }
+}

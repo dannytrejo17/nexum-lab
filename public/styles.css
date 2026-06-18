@@ -1,0 +1,79 @@
+:root {
+  --bg: #f8fafc;
+  --surface: #fff;
+  --text: #0f172a;
+  --muted: #64748b;
+  --border: #e2e8f0;
+  --brand: #0f766e;
+  --brand-dark: #0d9488;
+  --danger: #b91c1c;
+  --radius: 8px;
+  --font: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: var(--font); background: var(--bg); color: var(--text); line-height: 1.5; min-height: 100vh; }
+a { color: var(--brand); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.topnav {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0.875rem 1.5rem; background: var(--surface); border-bottom: 1px solid var(--border);
+}
+.topnav .brand { font-weight: 700; color: var(--text); text-decoration: none; }
+.topnav nav a { margin-left: 1.25rem; color: var(--muted); font-size: 0.9rem; text-decoration: none; }
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: 0.5rem 1rem; border-radius: var(--radius); border: none; cursor: pointer;
+  background: var(--brand); color: #fff; font-size: 0.875rem; font-weight: 500;
+}
+.btn:hover { background: var(--brand-dark); text-decoration: none; }
+.btn-outline { background: transparent; border: 1px solid var(--border); color: var(--text); }
+.btn-sm { padding: 0.35rem 0.75rem; font-size: 0.8125rem; }
+
+.shell { display: flex; min-height: calc(100vh - 53px); }
+.side {
+  width: 220px; background: var(--surface); border-right: 1px solid var(--border); padding: 1rem 0.75rem;
+}
+.side a {
+  display: block; padding: 0.45rem 0.75rem; border-radius: 6px; color: var(--muted);
+  font-size: 0.875rem; text-decoration: none; margin-bottom: 2px;
+}
+.side a.active, .side a:hover { background: #f1f5f9; color: var(--text); }
+.main { flex: 1; padding: 1.5rem 2rem; max-width: 1100px; }
+.main h1 { font-size: 1.375rem; margin-bottom: 0.25rem; }
+.muted { color: var(--muted); font-size: 0.875rem; }
+
+.card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 1.25rem; margin-top: 1rem;
+}
+.table { width: 100%; border-collapse: collapse; font-size: 0.875rem; }
+.table th, .table td { text-align: left; padding: 0.6rem 0.5rem; border-bottom: 1px solid var(--border); }
+.table th { color: var(--muted); font-weight: 500; font-size: 0.75rem; text-transform: uppercase; }
+
+.field { margin-bottom: 0.875rem; }
+.field label { display: block; font-size: 0.8125rem; font-weight: 500; margin-bottom: 0.3rem; }
+.field input, .field select, .field textarea {
+  width: 100%; padding: 0.5rem 0.65rem; border: 1px solid var(--border); border-radius: var(--radius); font: inherit;
+}
+.alert { padding: 0.65rem 0.85rem; border-radius: var(--radius); font-size: 0.875rem; margin-bottom: 0.75rem; }
+.alert-err { background: #fef2f2; color: var(--danger); border: 1px solid #fecaca; }
+.alert-ok { background: #ecfdf5; color: #047857; border: 1px solid #a7f3d0; }
+
+.hero { padding: 4rem 2rem; text-align: center; max-width: 720px; margin: 0 auto; }
+.hero h1 { font-size: 2.25rem; letter-spacing: -0.02em; }
+.hero p { color: var(--muted); margin: 1rem 0 1.5rem; }
+
+.auth { min-height: calc(100vh - 53px); display: flex; align-items: center; justify-content: center; padding: 2rem; }
+.auth-box { width: 100%; max-width: 400px; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; }
+
+.badge { font-size: 0.7rem; padding: 0.1rem 0.45rem; border-radius: 999px; background: #f1f5f9; color: #475569; }
+.badge-restricted { background: #fef3c7; color: #92400e; }
+
+code { font-family: ui-monospace, Consolas, monospace; font-size: 0.8rem; background: #f1f5f9; padding: 0.1em 0.35em; border-radius: 4px; }
+pre { background: #0f172a; color: #e2e8f0; padding: 1rem; border-radius: var(--radius); overflow-x: auto; font-size: 0.8rem; }
+
+.toast { position: fixed; bottom: 1rem; right: 1rem; background: #0f172a; color: #fff; padding: 0.65rem 1rem; border-radius: var(--radius); font-size: 0.8125rem; opacity: 0; transition: opacity .2s; z-index: 99; }
+.toast.show { opacity: 1; }
